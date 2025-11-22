@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+h1 {
+    background-color:#0D1B2A;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+#luck {
+    font-size: 2rem;
+}
+
+.boxex {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    /* background-color: #1B263B;
+    height: 300px;
+    width: 350px; */
+    gap: 1rem;
+}
+
+.box  h3, p {
+   
+    height: 50px;
+    line-height: 50px;
+    font-size: 40px;
+}
+
+.choices  {
+    margin-top: 3rem;
+}
+.img-choices {
+    margin-top: 4rem;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+}
+
+img {
+    height: 120px;
+    width: 120px;
+    /* object-fit: cover; */
+}
+
+.choose:hover {
+    background-color: black;
+    cursor: pointer;
+    border-radius: 80px;
+  
+}
+#winn {
+    background-color: #29524A;
+    color: rgb(255, 255, 255);
+    font-size: 3rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 25px;
+}
+
+
